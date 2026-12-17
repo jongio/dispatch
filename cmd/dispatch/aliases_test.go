@@ -36,7 +36,7 @@ func TestRunAliases_Text(t *testing.T) {
 	}
 	sessions := []data.Session{
 		{ID: "ses-1", Summary: "Add auth", Repository: "jongio/dispatch"},
-		{ID: "ses-2", Summary: "Fix deploy", Repository: "jongio/life"},
+		{ID: "ses-2", Summary: "Fix deploy", Repository: "example-org/sample-repo"},
 	}
 	withAliasesSeams(t, cfg, sessions)
 
